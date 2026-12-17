@@ -92,3 +92,4 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 - **GitHub**: [github.com/Anushka-Naik28](https://github.com/Anushka-Naik28)
 - **LinkedIn**: [linkedin.com/in/anushka-d-naik](https://linkedin.com/in/anushka-d-naik)
 - **Repository**: [github.com/Anushka-Naik28/Portfolio](https://github.com/Anushka-Naik28/Portfolio)
+- **Live Link**: [https://portfolio-three-ruby-13.vercel.app/](https://portfolio-three-ruby-13.vercel.app/)
